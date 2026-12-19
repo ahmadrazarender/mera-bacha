@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().getFullYear());document.querySelectorAll('.heart-button').forEach(btn=>btn.addEventListener('click',()=>{btn.classList.toggle('loved');btn.textContent=btn.classList.contains('loved')?'♥ Saved in my heart':'♡ Keep this memory';}));

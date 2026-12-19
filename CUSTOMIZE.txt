@@ -1,0 +1,1 @@
+The website title is “Gul, Mrs. To-Be of Rumi”. Heera is lovingly called Gul by Ahmad, and Heera calls Ahmad “Rumi”. You can edit any page text directly in its .html file. The site uses no backend and can be hosted free with GitHub Pages.
